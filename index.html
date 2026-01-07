@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Background Example</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+</head>
+<body>
+
+  <!-- Background layer -->
+  <div class="background"></div>
+
+
+<div class="actions">
+  <!-- Add button -->
+  <button class="add-btn" id="addBtn" onclick="toggleInfo()">
+    <i class="fa-solid fa-user-plus"></i>
+  </button>
+
+  <!-- Output info (no inputs) -->
+  <div class="info-box" id="infoBox">
+    <h1 style="text-align: center; font-family: sans-serif;">login</h1>
+    <p><input type="text" placeholder="First Name" max="10" required></p>
+    <p><input type="text" placeholder="Last Name" max="8" required></p>
+
+    <button class="validate-btn" onclick="addperson()">
+      <i class="fa-solid fa-check"></i>
+      Validate
+    </button>
+  </div>
+</div>
+
+
+
+<script src="file.js"></script>
+</body>
+</html>
